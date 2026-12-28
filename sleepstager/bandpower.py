@@ -19,3 +19,16 @@ def relative_bandpower(X, sfreq):
         axis=1,
     )
     return power / power.sum(axis=1, keepdims=True)
+
+
+def amplitude(X, night):
+    """One number per epoch: how big the waves are, on a log scale.
+
+    Band power only sees shares, so it misses that N3 waves are large and REM
+    waves are small. Each night is compared with its own typical epoch, because
+    headsets and people differ in overall signal size.
+    """
+    size = np.log10(X.std(axis=1) + 1e-12)
+    for n in np.unique(night):
+        size[night == n] -= np.median(size[night == n])
+    return size[:, None]

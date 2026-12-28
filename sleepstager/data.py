@@ -30,8 +30,8 @@ def find_pairs(folder):
     """Match each PSG file with the hypnogram from the same night."""
     folder = Path(folder)
     pairs = []
-    for psg in sorted(folder.glob("*-PSG.edf")):
-        match = sorted(folder.glob(psg.name[:7] + "*-Hypnogram.edf"))
+    for psg in sorted(folder.rglob("*-PSG.edf")):
+        match = sorted(psg.parent.glob(psg.name[:7] + "*-Hypnogram.edf"))
         if match:
             pairs.append((psg, match[0]))
     return pairs
