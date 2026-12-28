@@ -1,5 +1,9 @@
 mne
+pooch
 numpy
 scipy
+pandas
+scikit-learn
+numba
 matplotlib
 pytest
