@@ -1,0 +1,541 @@
+subject,model,training,problem,severity,macro_f1
+SC00,"Band power, linear",clean,noise,0,0.5352637905831099
+SC00,"Band power, linear",clean,noise,1,0.24235232140688176
+SC00,"Band power, linear",clean,noise,2,0.053599873298915704
+SC00,"Band power, linear",clean,noise,3,0.019689265929508818
+SC00,"Band power, linear",clean,noise,4,0.008073580166603422
+SC00,"Band power, linear",clean,muscle,0,0.5352637905831099
+SC00,"Band power, linear",clean,muscle,1,0.20847578030811578
+SC00,"Band power, linear",clean,muscle,2,0.1007277026729477
+SC00,"Band power, linear",clean,muscle,3,0.06534126836525944
+SC00,"Band power, linear",clean,muscle,4,0.06344591705857204
+SC00,"Band power, linear",clean,drift,0,0.5352637905831099
+SC00,"Band power, linear",clean,drift,1,0.54903529165517
+SC00,"Band power, linear",clean,drift,2,0.45858998486087554
+SC00,"Band power, linear",clean,drift,3,0.3802504033493684
+SC00,"Band power, linear",clean,drift,4,0.31945986781349356
+SC00,"Band power, linear",clean,dropout,0,0.5352637905831099
+SC00,"Band power, linear",clean,dropout,1,0.5195284655388965
+SC00,"Band power, linear",clean,dropout,2,0.510703737951507
+SC00,"Band power, linear",clean,dropout,3,0.4504127981934312
+SC00,"Band power, linear",clean,dropout,4,0.38771587054643875
+SC00,"Band power, linear",clean + noisy,noise,0,0.44747984219589637
+SC00,"Band power, linear",clean + noisy,noise,1,0.3715844278348842
+SC00,"Band power, linear",clean + noisy,noise,2,0.23142346480381853
+SC00,"Band power, linear",clean + noisy,noise,3,0.16664667085456827
+SC00,"Band power, linear",clean + noisy,noise,4,0.18939337472030632
+SC00,"Band power, linear",clean + noisy,muscle,0,0.44747984219589637
+SC00,"Band power, linear",clean + noisy,muscle,1,0.3881808577118829
+SC00,"Band power, linear",clean + noisy,muscle,2,0.3495277691386973
+SC00,"Band power, linear",clean + noisy,muscle,3,0.3128261136777623
+SC00,"Band power, linear",clean + noisy,muscle,4,0.24439052093442798
+SC00,"Band power, linear",clean + noisy,drift,0,0.44747984219589637
+SC00,"Band power, linear",clean + noisy,drift,1,0.47320204046813535
+SC00,"Band power, linear",clean + noisy,drift,2,0.4038413451402355
+SC00,"Band power, linear",clean + noisy,drift,3,0.3482438713298959
+SC00,"Band power, linear",clean + noisy,drift,4,0.3039253521791224
+SC00,"Band power, linear",clean + noisy,dropout,0,0.44747984219589637
+SC00,"Band power, linear",clean + noisy,dropout,1,0.4336774399559782
+SC00,"Band power, linear",clean + noisy,dropout,2,0.404766593155636
+SC00,"Band power, linear",clean + noisy,dropout,3,0.3560048030246561
+SC00,"Band power, linear",clean + noisy,dropout,4,0.3293542733917406
+SC00,"Band power, random forest",clean,noise,0,0.5435893609821705
+SC00,"Band power, random forest",clean,noise,1,0.14373143152770712
+SC00,"Band power, random forest",clean,noise,2,0.036500471843406844
+SC00,"Band power, random forest",clean,noise,3,0.022456813819577735
+SC00,"Band power, random forest",clean,noise,4,0.022446043165467625
+SC00,"Band power, random forest",clean,muscle,0,0.5435893609821705
+SC00,"Band power, random forest",clean,muscle,1,0.1739985691524421
+SC00,"Band power, random forest",clean,muscle,2,0.13779357914953677
+SC00,"Band power, random forest",clean,muscle,3,0.09560656372582525
+SC00,"Band power, random forest",clean,muscle,4,0.06308115863352592
+SC00,"Band power, random forest",clean,drift,0,0.5435893609821705
+SC00,"Band power, random forest",clean,drift,1,0.5556106770606497
+SC00,"Band power, random forest",clean,drift,2,0.5097379598889453
+SC00,"Band power, random forest",clean,drift,3,0.38815138602071975
+SC00,"Band power, random forest",clean,drift,4,0.32791262316592584
+SC00,"Band power, random forest",clean,dropout,0,0.5435893609821705
+SC00,"Band power, random forest",clean,dropout,1,0.5028420228048007
+SC00,"Band power, random forest",clean,dropout,2,0.4631881353683509
+SC00,"Band power, random forest",clean,dropout,3,0.3897132917083466
+SC00,"Band power, random forest",clean,dropout,4,0.336956895234731
+SC00,"Band power, random forest",clean + noisy,noise,0,0.5572182491981171
+SC00,"Band power, random forest",clean + noisy,noise,1,0.3646796440630256
+SC00,"Band power, random forest",clean + noisy,noise,2,0.3559450179001688
+SC00,"Band power, random forest",clean + noisy,noise,3,0.3501984375119397
+SC00,"Band power, random forest",clean + noisy,noise,4,0.3259502367952064
+SC00,"Band power, random forest",clean + noisy,muscle,0,0.5572182491981171
+SC00,"Band power, random forest",clean + noisy,muscle,1,0.33574082450354603
+SC00,"Band power, random forest",clean + noisy,muscle,2,0.3734673531900102
+SC00,"Band power, random forest",clean + noisy,muscle,3,0.39609614562082773
+SC00,"Band power, random forest",clean + noisy,muscle,4,0.35846332502593076
+SC00,"Band power, random forest",clean + noisy,drift,0,0.5572182491981171
+SC00,"Band power, random forest",clean + noisy,drift,1,0.5687905095568284
+SC00,"Band power, random forest",clean + noisy,drift,2,0.540480681767647
+SC00,"Band power, random forest",clean + noisy,drift,3,0.5172739710450555
+SC00,"Band power, random forest",clean + noisy,drift,4,0.545848769061479
+SC00,"Band power, random forest",clean + noisy,dropout,0,0.5572182491981171
+SC00,"Band power, random forest",clean + noisy,dropout,1,0.5169034065743208
+SC00,"Band power, random forest",clean + noisy,dropout,2,0.4813243848966069
+SC00,"Band power, random forest",clean + noisy,dropout,3,0.40651687011879944
+SC00,"Band power, random forest",clean + noisy,dropout,4,0.34880333100041366
+SC00,"Band power + amplitude, random forest",clean,noise,0,0.5665088601443974
+SC00,"Band power + amplitude, random forest",clean,noise,1,0.23999741472303696
+SC00,"Band power + amplitude, random forest",clean,noise,2,0.16930326460790385
+SC00,"Band power + amplitude, random forest",clean,noise,3,0.12199800399644785
+SC00,"Band power + amplitude, random forest",clean,noise,4,0.10208930766079476
+SC00,"Band power + amplitude, random forest",clean,muscle,0,0.5665088601443974
+SC00,"Band power + amplitude, random forest",clean,muscle,1,0.3031488707157043
+SC00,"Band power + amplitude, random forest",clean,muscle,2,0.24530655513420033
+SC00,"Band power + amplitude, random forest",clean,muscle,3,0.16950108427052962
+SC00,"Band power + amplitude, random forest",clean,muscle,4,0.0704960128028846
+SC00,"Band power + amplitude, random forest",clean,drift,0,0.5665088601443974
+SC00,"Band power + amplitude, random forest",clean,drift,1,0.5028708763420509
+SC00,"Band power + amplitude, random forest",clean,drift,2,0.47833989341897637
+SC00,"Band power + amplitude, random forest",clean,drift,3,0.39829485596824976
+SC00,"Band power + amplitude, random forest",clean,drift,4,0.3148245981191168
+SC00,"Band power + amplitude, random forest",clean,dropout,0,0.5665088601443974
+SC00,"Band power + amplitude, random forest",clean,dropout,1,0.5575741021751517
+SC00,"Band power + amplitude, random forest",clean,dropout,2,0.5386390022841223
+SC00,"Band power + amplitude, random forest",clean,dropout,3,0.4818293732273008
+SC00,"Band power + amplitude, random forest",clean,dropout,4,0.4066497305727103
+SC00,"Band power + amplitude, random forest",clean + noisy,noise,0,0.5601057329730379
+SC00,"Band power + amplitude, random forest",clean + noisy,noise,1,0.3422011687156126
+SC00,"Band power + amplitude, random forest",clean + noisy,noise,2,0.3931073842270387
+SC00,"Band power + amplitude, random forest",clean + noisy,noise,3,0.4613063349544387
+SC00,"Band power + amplitude, random forest",clean + noisy,noise,4,0.2992506852461342
+SC00,"Band power + amplitude, random forest",clean + noisy,muscle,0,0.5601057329730379
+SC00,"Band power + amplitude, random forest",clean + noisy,muscle,1,0.362557537792091
+SC00,"Band power + amplitude, random forest",clean + noisy,muscle,2,0.4145991196557185
+SC00,"Band power + amplitude, random forest",clean + noisy,muscle,3,0.44712542942593936
+SC00,"Band power + amplitude, random forest",clean + noisy,muscle,4,0.3142056467160244
+SC00,"Band power + amplitude, random forest",clean + noisy,drift,0,0.5601057329730379
+SC00,"Band power + amplitude, random forest",clean + noisy,drift,1,0.5099986151174682
+SC00,"Band power + amplitude, random forest",clean + noisy,drift,2,0.4863335268733799
+SC00,"Band power + amplitude, random forest",clean + noisy,drift,3,0.49197852663459
+SC00,"Band power + amplitude, random forest",clean + noisy,drift,4,0.47124802655043385
+SC00,"Band power + amplitude, random forest",clean + noisy,dropout,0,0.5601057329730379
+SC00,"Band power + amplitude, random forest",clean + noisy,dropout,1,0.5282510344791319
+SC00,"Band power + amplitude, random forest",clean + noisy,dropout,2,0.49781691615915163
+SC00,"Band power + amplitude, random forest",clean + noisy,dropout,3,0.419068501357188
+SC00,"Band power + amplitude, random forest",clean + noisy,dropout,4,0.37751287220148144
+SC00,"Random convolutions, linear",clean,noise,0,0.6460027357397992
+SC00,"Random convolutions, linear",clean,noise,1,0.4729261311099135
+SC00,"Random convolutions, linear",clean,noise,2,0.17435257313454486
+SC00,"Random convolutions, linear",clean,noise,3,0.028848799352359615
+SC00,"Random convolutions, linear",clean,noise,4,0.03037359700989891
+SC00,"Random convolutions, linear",clean,muscle,0,0.6460027357397992
+SC00,"Random convolutions, linear",clean,muscle,1,0.3451518101675518
+SC00,"Random convolutions, linear",clean,muscle,2,0.08973578043960759
+SC00,"Random convolutions, linear",clean,muscle,3,0.024839931153184162
+SC00,"Random convolutions, linear",clean,muscle,4,0.03147392886900846
+SC00,"Random convolutions, linear",clean,drift,0,0.6460027357397992
+SC00,"Random convolutions, linear",clean,drift,1,0.5134515334221468
+SC00,"Random convolutions, linear",clean,drift,2,0.3250130342714557
+SC00,"Random convolutions, linear",clean,drift,3,0.17241366313587414
+SC00,"Random convolutions, linear",clean,drift,4,0.1167237361832637
+SC00,"Random convolutions, linear",clean,dropout,0,0.6460027357397992
+SC00,"Random convolutions, linear",clean,dropout,1,0.6360534742885288
+SC00,"Random convolutions, linear",clean,dropout,2,0.5891576459354048
+SC00,"Random convolutions, linear",clean,dropout,3,0.34348756013008835
+SC00,"Random convolutions, linear",clean,dropout,4,0.21744050403885096
+SC00,"Random convolutions, linear",clean + noisy,noise,0,0.6513372909859039
+SC00,"Random convolutions, linear",clean + noisy,noise,1,0.6330697916305152
+SC00,"Random convolutions, linear",clean + noisy,noise,2,0.6262370602538528
+SC00,"Random convolutions, linear",clean + noisy,noise,3,0.5349833663655732
+SC00,"Random convolutions, linear",clean + noisy,noise,4,0.3082795630644823
+SC00,"Random convolutions, linear",clean + noisy,muscle,0,0.6513372909859039
+SC00,"Random convolutions, linear",clean + noisy,muscle,1,0.6314552067227116
+SC00,"Random convolutions, linear",clean + noisy,muscle,2,0.6219435719900519
+SC00,"Random convolutions, linear",clean + noisy,muscle,3,0.5440119636625842
+SC00,"Random convolutions, linear",clean + noisy,muscle,4,0.33882958860890316
+SC00,"Random convolutions, linear",clean + noisy,drift,0,0.6513372909859039
+SC00,"Random convolutions, linear",clean + noisy,drift,1,0.6390153166126661
+SC00,"Random convolutions, linear",clean + noisy,drift,2,0.6260581026226404
+SC00,"Random convolutions, linear",clean + noisy,drift,3,0.5545137736441187
+SC00,"Random convolutions, linear",clean + noisy,drift,4,0.42306630880324825
+SC00,"Random convolutions, linear",clean + noisy,dropout,0,0.6513372909859039
+SC00,"Random convolutions, linear",clean + noisy,dropout,1,0.646980447996272
+SC00,"Random convolutions, linear",clean + noisy,dropout,2,0.6274377830225789
+SC00,"Random convolutions, linear",clean + noisy,dropout,3,0.5989023345109235
+SC00,"Random convolutions, linear",clean + noisy,dropout,4,0.5282258468843823
+SC00,Always guess the commonest stage,clean,noise,0,0.0961790814357391
+SC00,Always guess the commonest stage,clean,noise,1,0.0961790814357391
+SC00,Always guess the commonest stage,clean,noise,2,0.0961790814357391
+SC00,Always guess the commonest stage,clean,noise,3,0.0961790814357391
+SC00,Always guess the commonest stage,clean,noise,4,0.0961790814357391
+SC00,Always guess the commonest stage,clean,muscle,0,0.0961790814357391
+SC00,Always guess the commonest stage,clean,muscle,1,0.0961790814357391
+SC00,Always guess the commonest stage,clean,muscle,2,0.0961790814357391
+SC00,Always guess the commonest stage,clean,muscle,3,0.0961790814357391
+SC00,Always guess the commonest stage,clean,muscle,4,0.0961790814357391
+SC00,Always guess the commonest stage,clean,drift,0,0.0961790814357391
+SC00,Always guess the commonest stage,clean,drift,1,0.0961790814357391
+SC00,Always guess the commonest stage,clean,drift,2,0.0961790814357391
+SC00,Always guess the commonest stage,clean,drift,3,0.0961790814357391
+SC00,Always guess the commonest stage,clean,drift,4,0.0961790814357391
+SC00,Always guess the commonest stage,clean,dropout,0,0.0961790814357391
+SC00,Always guess the commonest stage,clean,dropout,1,0.0961790814357391
+SC00,Always guess the commonest stage,clean,dropout,2,0.0961790814357391
+SC00,Always guess the commonest stage,clean,dropout,3,0.0961790814357391
+SC00,Always guess the commonest stage,clean,dropout,4,0.0961790814357391
+SC01,"Band power, linear",clean,noise,0,0.5713989584191196
+SC01,"Band power, linear",clean,noise,1,0.2582796381091732
+SC01,"Band power, linear",clean,noise,2,0.11154192102391695
+SC01,"Band power, linear",clean,noise,3,0.04892638036809816
+SC01,"Band power, linear",clean,noise,4,0.04892638036809816
+SC01,"Band power, linear",clean,muscle,0,0.5713989584191196
+SC01,"Band power, linear",clean,muscle,1,0.19595308528385275
+SC01,"Band power, linear",clean,muscle,2,0.050306593194558255
+SC01,"Band power, linear",clean,muscle,3,0.04892638036809816
+SC01,"Band power, linear",clean,muscle,4,0.04892638036809816
+SC01,"Band power, linear",clean,drift,0,0.5713989584191196
+SC01,"Band power, linear",clean,drift,1,0.4770866066521881
+SC01,"Band power, linear",clean,drift,2,0.34997868844031954
+SC01,"Band power, linear",clean,drift,3,0.28621077753607527
+SC01,"Band power, linear",clean,drift,4,0.1979834371332119
+SC01,"Band power, linear",clean,dropout,0,0.5713989584191196
+SC01,"Band power, linear",clean,dropout,1,0.5811716046815802
+SC01,"Band power, linear",clean,dropout,2,0.5623350298292994
+SC01,"Band power, linear",clean,dropout,3,0.5697446914638198
+SC01,"Band power, linear",clean,dropout,4,0.5406797613357247
+SC01,"Band power, linear",clean + noisy,noise,0,0.4479090597073929
+SC01,"Band power, linear",clean + noisy,noise,1,0.4382372152081492
+SC01,"Band power, linear",clean + noisy,noise,2,0.32014036008403146
+SC01,"Band power, linear",clean + noisy,noise,3,0.2636306153489503
+SC01,"Band power, linear",clean + noisy,noise,4,0.16144970890330593
+SC01,"Band power, linear",clean + noisy,muscle,0,0.4479090597073929
+SC01,"Band power, linear",clean + noisy,muscle,1,0.41617045647268724
+SC01,"Band power, linear",clean + noisy,muscle,2,0.29789828808346475
+SC01,"Band power, linear",clean + noisy,muscle,3,0.2843002239336254
+SC01,"Band power, linear",clean + noisy,muscle,4,0.26795341016162855
+SC01,"Band power, linear",clean + noisy,drift,0,0.4479090597073929
+SC01,"Band power, linear",clean + noisy,drift,1,0.40338228037113444
+SC01,"Band power, linear",clean + noisy,drift,2,0.32364817757114805
+SC01,"Band power, linear",clean + noisy,drift,3,0.2641367635322883
+SC01,"Band power, linear",clean + noisy,drift,4,0.16096674378563697
+SC01,"Band power, linear",clean + noisy,dropout,0,0.4479090597073929
+SC01,"Band power, linear",clean + noisy,dropout,1,0.4503392070770749
+SC01,"Band power, linear",clean + noisy,dropout,2,0.43610759156352313
+SC01,"Band power, linear",clean + noisy,dropout,3,0.4368883369756027
+SC01,"Band power, linear",clean + noisy,dropout,4,0.43606649264197606
+SC01,"Band power, random forest",clean,noise,0,0.6259288554737915
+SC01,"Band power, random forest",clean,noise,1,0.2370061980707922
+SC01,"Band power, random forest",clean,noise,2,0.06064628083136786
+SC01,"Band power, random forest",clean,noise,3,0.048270561106840894
+SC01,"Band power, random forest",clean,noise,4,0.04892638036809816
+SC01,"Band power, random forest",clean,muscle,0,0.6259288554737915
+SC01,"Band power, random forest",clean,muscle,1,0.13297691050985364
+SC01,"Band power, random forest",clean,muscle,2,0.04938080495356037
+SC01,"Band power, random forest",clean,muscle,3,0.04892638036809816
+SC01,"Band power, random forest",clean,muscle,4,0.04892638036809816
+SC01,"Band power, random forest",clean,drift,0,0.6259288554737915
+SC01,"Band power, random forest",clean,drift,1,0.5598851767621496
+SC01,"Band power, random forest",clean,drift,2,0.4226809682679886
+SC01,"Band power, random forest",clean,drift,3,0.3077703797922541
+SC01,"Band power, random forest",clean,drift,4,0.17832964159151504
+SC01,"Band power, random forest",clean,dropout,0,0.6259288554737915
+SC01,"Band power, random forest",clean,dropout,1,0.6342120201078358
+SC01,"Band power, random forest",clean,dropout,2,0.6044969441661359
+SC01,"Band power, random forest",clean,dropout,3,0.5493804246254161
+SC01,"Band power, random forest",clean,dropout,4,0.4904434919631136
+SC01,"Band power, random forest",clean + noisy,noise,0,0.6154035787988213
+SC01,"Band power, random forest",clean + noisy,noise,1,0.4437400416777971
+SC01,"Band power, random forest",clean + noisy,noise,2,0.42585993782290077
+SC01,"Band power, random forest",clean + noisy,noise,3,0.37306632039625176
+SC01,"Band power, random forest",clean + noisy,noise,4,0.4177343757619969
+SC01,"Band power, random forest",clean + noisy,muscle,0,0.6154035787988213
+SC01,"Band power, random forest",clean + noisy,muscle,1,0.40405618143337635
+SC01,"Band power, random forest",clean + noisy,muscle,2,0.48891444010510804
+SC01,"Band power, random forest",clean + noisy,muscle,3,0.47852701650276686
+SC01,"Band power, random forest",clean + noisy,muscle,4,0.5966100237587968
+SC01,"Band power, random forest",clean + noisy,drift,0,0.6154035787988213
+SC01,"Band power, random forest",clean + noisy,drift,1,0.5470442840844675
+SC01,"Band power, random forest",clean + noisy,drift,2,0.46579404693888754
+SC01,"Band power, random forest",clean + noisy,drift,3,0.486854404568561
+SC01,"Band power, random forest",clean + noisy,drift,4,0.4751798935280848
+SC01,"Band power, random forest",clean + noisy,dropout,0,0.6154035787988213
+SC01,"Band power, random forest",clean + noisy,dropout,1,0.6061867343461088
+SC01,"Band power, random forest",clean + noisy,dropout,2,0.5947159861683098
+SC01,"Band power, random forest",clean + noisy,dropout,3,0.5511692182120311
+SC01,"Band power, random forest",clean + noisy,dropout,4,0.5068640893539822
+SC01,"Band power + amplitude, random forest",clean,noise,0,0.6643849578525259
+SC01,"Band power + amplitude, random forest",clean,noise,1,0.35025134402159586
+SC01,"Band power + amplitude, random forest",clean,noise,2,0.06920418588305843
+SC01,"Band power + amplitude, random forest",clean,noise,3,0.04892638036809816
+SC01,"Band power + amplitude, random forest",clean,noise,4,0.04892638036809816
+SC01,"Band power + amplitude, random forest",clean,muscle,0,0.6643849578525259
+SC01,"Band power + amplitude, random forest",clean,muscle,1,0.26021929562378965
+SC01,"Band power + amplitude, random forest",clean,muscle,2,0.1376013423650604
+SC01,"Band power + amplitude, random forest",clean,muscle,3,0.052596755460642165
+SC01,"Band power + amplitude, random forest",clean,muscle,4,0.04892638036809816
+SC01,"Band power + amplitude, random forest",clean,drift,0,0.6643849578525259
+SC01,"Band power + amplitude, random forest",clean,drift,1,0.5948709157529907
+SC01,"Band power + amplitude, random forest",clean,drift,2,0.45686792686900357
+SC01,"Band power + amplitude, random forest",clean,drift,3,0.2910915085389975
+SC01,"Band power + amplitude, random forest",clean,drift,4,0.19934005832000679
+SC01,"Band power + amplitude, random forest",clean,dropout,0,0.6643849578525259
+SC01,"Band power + amplitude, random forest",clean,dropout,1,0.666196370275842
+SC01,"Band power + amplitude, random forest",clean,dropout,2,0.6410944916146415
+SC01,"Band power + amplitude, random forest",clean,dropout,3,0.6505284069558123
+SC01,"Band power + amplitude, random forest",clean,dropout,4,0.6459160072655199
+SC01,"Band power + amplitude, random forest",clean + noisy,noise,0,0.638854460623831
+SC01,"Band power + amplitude, random forest",clean + noisy,noise,1,0.46616471437784385
+SC01,"Band power + amplitude, random forest",clean + noisy,noise,2,0.35235402847580394
+SC01,"Band power + amplitude, random forest",clean + noisy,noise,3,0.569953138148771
+SC01,"Band power + amplitude, random forest",clean + noisy,noise,4,0.3505169149574151
+SC01,"Band power + amplitude, random forest",clean + noisy,muscle,0,0.638854460623831
+SC01,"Band power + amplitude, random forest",clean + noisy,muscle,1,0.41522689602191976
+SC01,"Band power + amplitude, random forest",clean + noisy,muscle,2,0.43736768507652835
+SC01,"Band power + amplitude, random forest",clean + noisy,muscle,3,0.5351970804576508
+SC01,"Band power + amplitude, random forest",clean + noisy,muscle,4,0.48620989531670106
+SC01,"Band power + amplitude, random forest",clean + noisy,drift,0,0.638854460623831
+SC01,"Band power + amplitude, random forest",clean + noisy,drift,1,0.5781096814827048
+SC01,"Band power + amplitude, random forest",clean + noisy,drift,2,0.4948402518663432
+SC01,"Band power + amplitude, random forest",clean + noisy,drift,3,0.47233475257199514
+SC01,"Band power + amplitude, random forest",clean + noisy,drift,4,0.42044927087772804
+SC01,"Band power + amplitude, random forest",clean + noisy,dropout,0,0.638854460623831
+SC01,"Band power + amplitude, random forest",clean + noisy,dropout,1,0.6424096731112778
+SC01,"Band power + amplitude, random forest",clean + noisy,dropout,2,0.6376290529656029
+SC01,"Band power + amplitude, random forest",clean + noisy,dropout,3,0.6295379495856588
+SC01,"Band power + amplitude, random forest",clean + noisy,dropout,4,0.6192206630997087
+SC01,"Random convolutions, linear",clean,noise,0,0.7585269744925253
+SC01,"Random convolutions, linear",clean,noise,1,0.6024561352110092
+SC01,"Random convolutions, linear",clean,noise,2,0.25925955568287484
+SC01,"Random convolutions, linear",clean,noise,3,0.07558956624125325
+SC01,"Random convolutions, linear",clean,noise,4,0.05473785927773658
+SC01,"Random convolutions, linear",clean,muscle,0,0.7585269744925253
+SC01,"Random convolutions, linear",clean,muscle,1,0.44754639516885525
+SC01,"Random convolutions, linear",clean,muscle,2,0.15405475545104935
+SC01,"Random convolutions, linear",clean,muscle,3,0.07530614762773083
+SC01,"Random convolutions, linear",clean,muscle,4,0.051972896312637885
+SC01,"Random convolutions, linear",clean,drift,0,0.7585269744925253
+SC01,"Random convolutions, linear",clean,drift,1,0.5518096672686278
+SC01,"Random convolutions, linear",clean,drift,2,0.2519078767582191
+SC01,"Random convolutions, linear",clean,drift,3,0.12853039113513548
+SC01,"Random convolutions, linear",clean,drift,4,0.07381876635168502
+SC01,"Random convolutions, linear",clean,dropout,0,0.7585269744925253
+SC01,"Random convolutions, linear",clean,dropout,1,0.7327890669233004
+SC01,"Random convolutions, linear",clean,dropout,2,0.5463441917982088
+SC01,"Random convolutions, linear",clean,dropout,3,0.23955763764456242
+SC01,"Random convolutions, linear",clean,dropout,4,0.20816702117416383
+SC01,"Random convolutions, linear",clean + noisy,noise,0,0.7360235470730845
+SC01,"Random convolutions, linear",clean + noisy,noise,1,0.6866398272203353
+SC01,"Random convolutions, linear",clean + noisy,noise,2,0.6485056690103438
+SC01,"Random convolutions, linear",clean + noisy,noise,3,0.5531434500204251
+SC01,"Random convolutions, linear",clean + noisy,noise,4,0.3735645189514062
+SC01,"Random convolutions, linear",clean + noisy,muscle,0,0.7360235470730845
+SC01,"Random convolutions, linear",clean + noisy,muscle,1,0.6834841715042821
+SC01,"Random convolutions, linear",clean + noisy,muscle,2,0.6382670112998268
+SC01,"Random convolutions, linear",clean + noisy,muscle,3,0.5510140562617061
+SC01,"Random convolutions, linear",clean + noisy,muscle,4,0.43377729698197476
+SC01,"Random convolutions, linear",clean + noisy,drift,0,0.7360235470730845
+SC01,"Random convolutions, linear",clean + noisy,drift,1,0.709337207523262
+SC01,"Random convolutions, linear",clean + noisy,drift,2,0.6607090087145132
+SC01,"Random convolutions, linear",clean + noisy,drift,3,0.5679779982069055
+SC01,"Random convolutions, linear",clean + noisy,drift,4,0.4841067598431697
+SC01,"Random convolutions, linear",clean + noisy,dropout,0,0.7360235470730845
+SC01,"Random convolutions, linear",clean + noisy,dropout,1,0.7296160176990089
+SC01,"Random convolutions, linear",clean + noisy,dropout,2,0.7062523098339067
+SC01,"Random convolutions, linear",clean + noisy,dropout,3,0.659916572761856
+SC01,"Random convolutions, linear",clean + noisy,dropout,4,0.5632381345253782
+SC01,Always guess the commonest stage,clean,noise,0,0.13921959555682142
+SC01,Always guess the commonest stage,clean,noise,1,0.13921959555682142
+SC01,Always guess the commonest stage,clean,noise,2,0.13921959555682142
+SC01,Always guess the commonest stage,clean,noise,3,0.13921959555682142
+SC01,Always guess the commonest stage,clean,noise,4,0.13921959555682142
+SC01,Always guess the commonest stage,clean,muscle,0,0.13921959555682142
+SC01,Always guess the commonest stage,clean,muscle,1,0.13921959555682142
+SC01,Always guess the commonest stage,clean,muscle,2,0.13921959555682142
+SC01,Always guess the commonest stage,clean,muscle,3,0.13921959555682142
+SC01,Always guess the commonest stage,clean,muscle,4,0.13921959555682142
+SC01,Always guess the commonest stage,clean,drift,0,0.13921959555682142
+SC01,Always guess the commonest stage,clean,drift,1,0.13921959555682142
+SC01,Always guess the commonest stage,clean,drift,2,0.13921959555682142
+SC01,Always guess the commonest stage,clean,drift,3,0.13921959555682142
+SC01,Always guess the commonest stage,clean,drift,4,0.13921959555682142
+SC01,Always guess the commonest stage,clean,dropout,0,0.13921959555682142
+SC01,Always guess the commonest stage,clean,dropout,1,0.13921959555682142
+SC01,Always guess the commonest stage,clean,dropout,2,0.13921959555682142
+SC01,Always guess the commonest stage,clean,dropout,3,0.13921959555682142
+SC01,Always guess the commonest stage,clean,dropout,4,0.13921959555682142
+SC02,"Band power, linear",clean,noise,0,0.6556386984643159
+SC02,"Band power, linear",clean,noise,1,0.3433278817238886
+SC02,"Band power, linear",clean,noise,2,0.17107362962404077
+SC02,"Band power, linear",clean,noise,3,0.0492298679424903
+SC02,"Band power, linear",clean,noise,4,0.044288840262582056
+SC02,"Band power, linear",clean,muscle,0,0.6556386984643159
+SC02,"Band power, linear",clean,muscle,1,0.18935776857550726
+SC02,"Band power, linear",clean,muscle,2,0.04640853264382676
+SC02,"Band power, linear",clean,muscle,3,0.04425010931351115
+SC02,"Band power, linear",clean,muscle,4,0.04425010931351115
+SC02,"Band power, linear",clean,drift,0,0.6556386984643159
+SC02,"Band power, linear",clean,drift,1,0.4822249940983648
+SC02,"Band power, linear",clean,drift,2,0.3362026401480858
+SC02,"Band power, linear",clean,drift,3,0.2720718713618654
+SC02,"Band power, linear",clean,drift,4,0.19027494020361282
+SC02,"Band power, linear",clean,dropout,0,0.6556386984643159
+SC02,"Band power, linear",clean,dropout,1,0.6587454441580223
+SC02,"Band power, linear",clean,dropout,2,0.6675378083715457
+SC02,"Band power, linear",clean,dropout,3,0.643033123917051
+SC02,"Band power, linear",clean,dropout,4,0.6281610474618387
+SC02,"Band power, linear",clean + noisy,noise,0,0.5080132086238855
+SC02,"Band power, linear",clean + noisy,noise,1,0.40038661957159327
+SC02,"Band power, linear",clean + noisy,noise,2,0.20811762069408452
+SC02,"Band power, linear",clean + noisy,noise,3,0.14688296427962952
+SC02,"Band power, linear",clean + noisy,noise,4,0.13204385091023835
+SC02,"Band power, linear",clean + noisy,muscle,0,0.5080132086238855
+SC02,"Band power, linear",clean + noisy,muscle,1,0.5987231916395863
+SC02,"Band power, linear",clean + noisy,muscle,2,0.44410633827648177
+SC02,"Band power, linear",clean + noisy,muscle,3,0.31570003030797295
+SC02,"Band power, linear",clean + noisy,muscle,4,0.30249487760825344
+SC02,"Band power, linear",clean + noisy,drift,0,0.5080132086238855
+SC02,"Band power, linear",clean + noisy,drift,1,0.3980767760732722
+SC02,"Band power, linear",clean + noisy,drift,2,0.2881011554724658
+SC02,"Band power, linear",clean + noisy,drift,3,0.20768699163402457
+SC02,"Band power, linear",clean + noisy,drift,4,0.1239780117756026
+SC02,"Band power, linear",clean + noisy,dropout,0,0.5080132086238855
+SC02,"Band power, linear",clean + noisy,dropout,1,0.5142412983727532
+SC02,"Band power, linear",clean + noisy,dropout,2,0.5157753333698826
+SC02,"Band power, linear",clean + noisy,dropout,3,0.516026293989856
+SC02,"Band power, linear",clean + noisy,dropout,4,0.5095100424559537
+SC02,"Band power, random forest",clean,noise,0,0.5994684989697461
+SC02,"Band power, random forest",clean,noise,1,0.2576937335058021
+SC02,"Band power, random forest",clean,noise,2,0.05182894815263191
+SC02,"Band power, random forest",clean,noise,3,0.04425010931351115
+SC02,"Band power, random forest",clean,noise,4,0.04425010931351115
+SC02,"Band power, random forest",clean,muscle,0,0.5994684989697461
+SC02,"Band power, random forest",clean,muscle,1,0.1114000495171091
+SC02,"Band power, random forest",clean,muscle,2,0.04933063584120159
+SC02,"Band power, random forest",clean,muscle,3,0.04425010931351115
+SC02,"Band power, random forest",clean,muscle,4,0.04425010931351115
+SC02,"Band power, random forest",clean,drift,0,0.5994684989697461
+SC02,"Band power, random forest",clean,drift,1,0.4538810854969443
+SC02,"Band power, random forest",clean,drift,2,0.3052489476743948
+SC02,"Band power, random forest",clean,drift,3,0.21817107420657464
+SC02,"Band power, random forest",clean,drift,4,0.1317309065092606
+SC02,"Band power, random forest",clean,dropout,0,0.5994684989697461
+SC02,"Band power, random forest",clean,dropout,1,0.6118637739788554
+SC02,"Band power, random forest",clean,dropout,2,0.6213095807898423
+SC02,"Band power, random forest",clean,dropout,3,0.6041568559924805
+SC02,"Band power, random forest",clean,dropout,4,0.57840344011985
+SC02,"Band power, random forest",clean + noisy,noise,0,0.5914534592014107
+SC02,"Band power, random forest",clean + noisy,noise,1,0.4278860220829287
+SC02,"Band power, random forest",clean + noisy,noise,2,0.38526933962087556
+SC02,"Band power, random forest",clean + noisy,noise,3,0.2927417332147956
+SC02,"Band power, random forest",clean + noisy,noise,4,0.3929517608329312
+SC02,"Band power, random forest",clean + noisy,muscle,0,0.5914534592014107
+SC02,"Band power, random forest",clean + noisy,muscle,1,0.3459118703042466
+SC02,"Band power, random forest",clean + noisy,muscle,2,0.4032566977927943
+SC02,"Band power, random forest",clean + noisy,muscle,3,0.3785839092559652
+SC02,"Band power, random forest",clean + noisy,muscle,4,0.6087942614010597
+SC02,"Band power, random forest",clean + noisy,drift,0,0.5914534592014107
+SC02,"Band power, random forest",clean + noisy,drift,1,0.4716465731872253
+SC02,"Band power, random forest",clean + noisy,drift,2,0.4329275061617519
+SC02,"Band power, random forest",clean + noisy,drift,3,0.4725723413728602
+SC02,"Band power, random forest",clean + noisy,drift,4,0.4977417820416927
+SC02,"Band power, random forest",clean + noisy,dropout,0,0.5914534592014107
+SC02,"Band power, random forest",clean + noisy,dropout,1,0.6005726078998117
+SC02,"Band power, random forest",clean + noisy,dropout,2,0.6024001645536513
+SC02,"Band power, random forest",clean + noisy,dropout,3,0.589132494725346
+SC02,"Band power, random forest",clean + noisy,dropout,4,0.5505307448142581
+SC02,"Band power + amplitude, random forest",clean,noise,0,0.699533600278373
+SC02,"Band power + amplitude, random forest",clean,noise,1,0.3168531410872505
+SC02,"Band power + amplitude, random forest",clean,noise,2,0.11944299742417189
+SC02,"Band power + amplitude, random forest",clean,noise,3,0.04425010931351115
+SC02,"Band power + amplitude, random forest",clean,noise,4,0.04425010931351115
+SC02,"Band power + amplitude, random forest",clean,muscle,0,0.699533600278373
+SC02,"Band power + amplitude, random forest",clean,muscle,1,0.19086574954444244
+SC02,"Band power + amplitude, random forest",clean,muscle,2,0.13214571762709326
+SC02,"Band power + amplitude, random forest",clean,muscle,3,0.04425010931351115
+SC02,"Band power + amplitude, random forest",clean,muscle,4,0.04425010931351115
+SC02,"Band power + amplitude, random forest",clean,drift,0,0.699533600278373
+SC02,"Band power + amplitude, random forest",clean,drift,1,0.58764220973502
+SC02,"Band power + amplitude, random forest",clean,drift,2,0.3638222010980888
+SC02,"Band power + amplitude, random forest",clean,drift,3,0.2654407609664232
+SC02,"Band power + amplitude, random forest",clean,drift,4,0.15949928884972117
+SC02,"Band power + amplitude, random forest",clean,dropout,0,0.699533600278373
+SC02,"Band power + amplitude, random forest",clean,dropout,1,0.69679408108888
+SC02,"Band power + amplitude, random forest",clean,dropout,2,0.7139927069699737
+SC02,"Band power + amplitude, random forest",clean,dropout,3,0.6711105647106562
+SC02,"Band power + amplitude, random forest",clean,dropout,4,0.6265118882138593
+SC02,"Band power + amplitude, random forest",clean + noisy,noise,0,0.6426645087973626
+SC02,"Band power + amplitude, random forest",clean + noisy,noise,1,0.38433663043148825
+SC02,"Band power + amplitude, random forest",clean + noisy,noise,2,0.36654734227566427
+SC02,"Band power + amplitude, random forest",clean + noisy,noise,3,0.4551584360459266
+SC02,"Band power + amplitude, random forest",clean + noisy,noise,4,0.408610537467687
+SC02,"Band power + amplitude, random forest",clean + noisy,muscle,0,0.6426645087973626
+SC02,"Band power + amplitude, random forest",clean + noisy,muscle,1,0.3914250441452586
+SC02,"Band power + amplitude, random forest",clean + noisy,muscle,2,0.43626899724507534
+SC02,"Band power + amplitude, random forest",clean + noisy,muscle,3,0.5295417166884381
+SC02,"Band power + amplitude, random forest",clean + noisy,muscle,4,0.5126351719542395
+SC02,"Band power + amplitude, random forest",clean + noisy,drift,0,0.6426645087973626
+SC02,"Band power + amplitude, random forest",clean + noisy,drift,1,0.5273297665873782
+SC02,"Band power + amplitude, random forest",clean + noisy,drift,2,0.4830399242717901
+SC02,"Band power + amplitude, random forest",clean + noisy,drift,3,0.47675044747268647
+SC02,"Band power + amplitude, random forest",clean + noisy,drift,4,0.441897935549325
+SC02,"Band power + amplitude, random forest",clean + noisy,dropout,0,0.6426645087973626
+SC02,"Band power + amplitude, random forest",clean + noisy,dropout,1,0.6485760575630202
+SC02,"Band power + amplitude, random forest",clean + noisy,dropout,2,0.6554859500998613
+SC02,"Band power + amplitude, random forest",clean + noisy,dropout,3,0.6339316708396252
+SC02,"Band power + amplitude, random forest",clean + noisy,dropout,4,0.5989453436387634
+SC02,"Random convolutions, linear",clean,noise,0,0.6974177950183689
+SC02,"Random convolutions, linear",clean,noise,1,0.5920903638055153
+SC02,"Random convolutions, linear",clean,noise,2,0.30357421395421
+SC02,"Random convolutions, linear",clean,noise,3,0.08044883375486772
+SC02,"Random convolutions, linear",clean,noise,4,0.04982988649452731
+SC02,"Random convolutions, linear",clean,muscle,0,0.6974177950183689
+SC02,"Random convolutions, linear",clean,muscle,1,0.45563990956263895
+SC02,"Random convolutions, linear",clean,muscle,2,0.2229026307285149
+SC02,"Random convolutions, linear",clean,muscle,3,0.07298813928308256
+SC02,"Random convolutions, linear",clean,muscle,4,0.048054659515940706
+SC02,"Random convolutions, linear",clean,drift,0,0.6974177950183689
+SC02,"Random convolutions, linear",clean,drift,1,0.463232533042642
+SC02,"Random convolutions, linear",clean,drift,2,0.23258892417020416
+SC02,"Random convolutions, linear",clean,drift,3,0.08093227507743388
+SC02,"Random convolutions, linear",clean,drift,4,0.055385829847491005
+SC02,"Random convolutions, linear",clean,dropout,0,0.6974177950183689
+SC02,"Random convolutions, linear",clean,dropout,1,0.6567126853057444
+SC02,"Random convolutions, linear",clean,dropout,2,0.5774970466663099
+SC02,"Random convolutions, linear",clean,dropout,3,0.38440586085532324
+SC02,"Random convolutions, linear",clean,dropout,4,0.1893811267429406
+SC02,"Random convolutions, linear",clean + noisy,noise,0,0.6934229057117043
+SC02,"Random convolutions, linear",clean + noisy,noise,1,0.6241728681869525
+SC02,"Random convolutions, linear",clean + noisy,noise,2,0.5829523951376482
+SC02,"Random convolutions, linear",clean + noisy,noise,3,0.5438851378507901
+SC02,"Random convolutions, linear",clean + noisy,noise,4,0.40733023928848766
+SC02,"Random convolutions, linear",clean + noisy,muscle,0,0.6934229057117043
+SC02,"Random convolutions, linear",clean + noisy,muscle,1,0.5947406925833245
+SC02,"Random convolutions, linear",clean + noisy,muscle,2,0.5561315635336033
+SC02,"Random convolutions, linear",clean + noisy,muscle,3,0.5053040062638372
+SC02,"Random convolutions, linear",clean + noisy,muscle,4,0.4159808698267704
+SC02,"Random convolutions, linear",clean + noisy,drift,0,0.6934229057117043
+SC02,"Random convolutions, linear",clean + noisy,drift,1,0.6528202875197023
+SC02,"Random convolutions, linear",clean + noisy,drift,2,0.5806570650326164
+SC02,"Random convolutions, linear",clean + noisy,drift,3,0.5175477144413227
+SC02,"Random convolutions, linear",clean + noisy,drift,4,0.41654434153598296
+SC02,"Random convolutions, linear",clean + noisy,dropout,0,0.6934229057117043
+SC02,"Random convolutions, linear",clean + noisy,dropout,1,0.6760360796001947
+SC02,"Random convolutions, linear",clean + noisy,dropout,2,0.6492756546765796
+SC02,"Random convolutions, linear",clean + noisy,dropout,3,0.6238097933370887
+SC02,"Random convolutions, linear",clean + noisy,dropout,4,0.5242096683885932
+SC02,Always guess the commonest stage,clean,noise,0,0.12707145253270716
+SC02,Always guess the commonest stage,clean,noise,1,0.12707145253270716
+SC02,Always guess the commonest stage,clean,noise,2,0.12707145253270716
+SC02,Always guess the commonest stage,clean,noise,3,0.12707145253270716
+SC02,Always guess the commonest stage,clean,noise,4,0.12707145253270716
+SC02,Always guess the commonest stage,clean,muscle,0,0.12707145253270716
+SC02,Always guess the commonest stage,clean,muscle,1,0.12707145253270716
+SC02,Always guess the commonest stage,clean,muscle,2,0.12707145253270716
+SC02,Always guess the commonest stage,clean,muscle,3,0.12707145253270716
+SC02,Always guess the commonest stage,clean,muscle,4,0.12707145253270716
+SC02,Always guess the commonest stage,clean,drift,0,0.12707145253270716
+SC02,Always guess the commonest stage,clean,drift,1,0.12707145253270716
+SC02,Always guess the commonest stage,clean,drift,2,0.12707145253270716
+SC02,Always guess the commonest stage,clean,drift,3,0.12707145253270716
+SC02,Always guess the commonest stage,clean,drift,4,0.12707145253270716
+SC02,Always guess the commonest stage,clean,dropout,0,0.12707145253270716
+SC02,Always guess the commonest stage,clean,dropout,1,0.12707145253270716
+SC02,Always guess the commonest stage,clean,dropout,2,0.12707145253270716
+SC02,Always guess the commonest stage,clean,dropout,3,0.12707145253270716
+SC02,Always guess the commonest stage,clean,dropout,4,0.12707145253270716

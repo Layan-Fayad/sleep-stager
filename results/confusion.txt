@@ -1,0 +1,31 @@
+Band power, linear
+            W   N1    N2   N3  REM
+true W    466  194     0  100  183
+true N1   108  187    54   31  216
+true N2    75   50  1956  405  306
+true N3    18    7   127  767   13
+true REM   88   88    27   11  814
+
+Band power, random forest
+            W   N1    N2   N3  REM
+true W    509  235     6   72  121
+true N1   138  187    86   14  171
+true N2    58   91  2141  298  204
+true N3    34   10   213  672    3
+true REM   76  166    91    1  694
+
+Band power + amplitude, random forest
+            W   N1    N2   N3  REM
+true W    498  165    92   91   97
+true N1    63  259   104   10  160
+true N2    57   60  2243  305  127
+true N3    38    5   155  734    0
+true REM   46  144    66    2  770
+
+Random convolutions, linear
+            W   N1    N2   N3  REM
+true W    710  124     5    3  101
+true N1    51  255   123   15  152
+true N2     6   92  2211  319  164
+true N3     0    5    57  856   14
+true REM   21  161    69    5  772
