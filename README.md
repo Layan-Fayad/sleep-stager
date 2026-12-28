@@ -32,7 +32,3 @@ python -m pytest           # checks on simulated signals
 ## Reference
 
 Dempster, Petitjean and Webb (2020), *ROCKET: exceptionally fast and accurate time series classification using random convolutional kernels*.
-
-## AI assistance
-
-The data loading, band-power code, tests and project setup were written with Claude.
